@@ -1,5 +1,4 @@
 To install SourcePawn syntax highlight in Notepad++
-
 Go to Language -> Define your Language...
 
 Click "Import" button and choose *.xml file.
